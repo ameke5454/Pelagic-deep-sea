@@ -1484,9 +1484,6 @@ ggsave(
 # ============================================================
 # 16. KEY RESULTS TEXT FILE
 # ============================================================
-# Use printed result tables rather than sprintf() extraction here.
-# This is deliberately robust to classed objects returned by vegan
-# and avoids coercion errors across package versions.
 
 key_results <- c(
   "FINAL THESIS ANALYSIS — KEY OUTPUTS",
